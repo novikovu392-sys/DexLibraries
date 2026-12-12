@@ -1,0 +1,6 @@
+{
+  "name": "DexLibraries",
+  "version": "1.0.0",
+  "description": "Package repository for the Dex programming language",
+  "libraries_path": "libraries"
+}

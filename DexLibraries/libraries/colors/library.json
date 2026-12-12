@@ -1,0 +1,8 @@
+{
+  "name": "colors",
+  "version": "1.0.0",
+  "description": "ANSI colored console text for Dex",
+  "main": "colors.py",
+  "language": "python",
+  "author": "DexLibraries"
+}
