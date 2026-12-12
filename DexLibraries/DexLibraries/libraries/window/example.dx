@@ -1,0 +1,6 @@
+import window
+
+window.create("Моя Windows-программа", 420, 300)
+window.label("Привет из Dex!")
+window.button("Нажми меня")
+window.show()

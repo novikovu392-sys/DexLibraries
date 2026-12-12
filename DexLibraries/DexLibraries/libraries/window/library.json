@@ -1,0 +1,9 @@
+{
+  "name": "window",
+  "version": "1.0.0",
+  "description": "Создание окон Windows-приложений в Dex на PyQt6",
+  "main": "window.py",
+  "dependencies": [
+    "PyQt6"
+  ]
+}
